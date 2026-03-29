@@ -1,0 +1,22 @@
+
+<html>
+  <head></head>
+  <body>
+    <h1>Albums</h1>
+
+    {% if album %}
+        <div>
+
+        Title: {{album.title}}
+        Released: {{album.release_year}}
+        </div>
+    {% endif %}
+    {% for album in albums %}
+        <div>
+        <a href="/albums/{{album.id}}">Title: {{album.title}}</a>
+        Released: {{album.release_year}}
+        </div>
+    {% endfor %}
+
+  </body>
+</html>
